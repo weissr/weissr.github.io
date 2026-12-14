@@ -262,13 +262,6 @@ h1, h2, h3 {
     color: #ffffff;
 }
 
-.section-subtitle {
-    font-weight: 300;
-    font-size: 1rem;
-    color: #666;
-    margin-top: 8px;
-}
-
 /* ========================================
    CARD SECTIONS (claras)
    ======================================== */
@@ -760,14 +753,6 @@ h1, h2, h3 {
     height: 20px;
     fill: #333;
     flex-shrink: 0;
-}
-
-.series-card-count {
-    font-family: 'Bebas Neue', cursive;
-    font-size: 0.8rem;
-    letter-spacing: 1.5px;
-    color: #888;
-    margin-bottom: 10px;
 }
 
 .series-card-desc {

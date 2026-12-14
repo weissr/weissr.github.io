@@ -4,9 +4,11 @@ This repository is the source for **[gorkaleguina.com](https://www.gorkaleguina.
 
 ## What’s in here
 
-- **Landing page** (`index.html`) — profile header, link list, social networks, and footer with a copyright / all-rights-reserved notice.
-- **Other static pages** in the repo use plain **HTML**, **CSS**, and **client-side JavaScript** only: for example, **search** and **filter** controls, **cards** with short descriptions, and **buttons** that open external destinations. There is **no backend** and no server-side processing.
-- **`_redirects`** — HTTP redirects for affiliate-friendly URLs (no Worker script).
+- **Landing page** (`index.html`, `css/`, `js/`) — profile header, discount and recommended links, social networks, light/dark theme toggle, and footer with a copyright / all-rights-reserved notice.
+- **Media kit** (`portfolio/`) — private page reachable only by URL (`noindex`), available in Spanish, English and French (`portfolio/js/i18n.js`).
+- **`_redirects`** — HTTP redirects for affiliate-friendly URLs such as `/siroko` (302) and permanent redirects from the old `/amazon` and `/productos-amazon` paths to the Amazon shop (301). No Worker script.
+- **`_testing/`** — email signature templates kept in the repo for reference. They are excluded from deployment through `.assetsignore`.
+- **`robots.txt`, `sitemap.xml`, `llms.txt`** — crawler and LLM-facing metadata. Only the home page is indexable.
 
 There is no server-side code: plain HTML, CSS, and a little JavaScript where needed.
 

@@ -42,10 +42,8 @@
   <meta name="twitter:description" content="Gorka Leguina, creador de contenido de esquí, freeride y trail running en español.">
   <meta name="twitter:image" content="https://www.gorkaleguina.com/img/og-gorka-leguina.jpg">
   <meta name="twitter:image:alt" content="Gorka Leguina, creador de contenido de esquí, freeride y trail running">
+  <link rel="preload" href="fonts/bebas-neue-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400&family=Noto+Sans+Display:wght@300;500&display=swap" rel="stylesheet">
   <script src="js/main.js" defer></script>
   <script type="application/ld+json">
   {
@@ -117,10 +115,13 @@
   </button>
   <div class="page">
     <header class="header">
-      <img class="avatar reveal" src="img/mini_profile.jpg" width="72" height="72" alt="Foto de Gorka Leguina">
-      <h1 class="name reveal">Gorka Leguina</h1>
-      <p class="handle reveal">@gorkaleguina</p>
-      <p class="disciplines reveal">Esquí · Freeride · Trail running</p>
+      <picture>
+        <source srcset="img/mini_profile.webp" type="image/webp">
+        <img class="avatar" src="img/mini_profile.jpg" width="72" height="72" alt="Foto de Gorka Leguina" fetchpriority="high">
+      </picture>
+      <h1 class="name">Gorka Leguina</h1>
+      <p class="handle">@gorkaleguina</p>
+      <p class="disciplines">Esquí · Freeride · Trail running</p>
     </header>
 
     <svg class="ridge" viewBox="0 0 480 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">

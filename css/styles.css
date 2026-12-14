@@ -3,6 +3,30 @@
    Perfil de desnivel
    ======================================== */
 
+@font-face {
+    font-family: "Bebas Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/bebas-neue-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "IBM Plex Mono";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/ibm-plex-mono-400-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Noto Sans Display";
+    font-style: normal;
+    font-weight: 300 500;
+    font-display: swap;
+    src: url("../fonts/noto-sans-display-latin.woff2") format("woff2");
+}
+
 :root {
     --snow: #F7F8FA;
     --white: #FFFFFF;
@@ -482,11 +506,6 @@ button {
     animation: fade-up 420ms var(--ease) forwards;
     animation-delay: calc(600ms + (var(--d, 0) * 40ms));
 }
-
-.header .avatar { --d: 0; }
-.header .name { --d: 1; }
-.header .handle { --d: 2; }
-.header .disciplines { --d: 3; }
 
 .block--discounts .eyebrow { --d: 4; }
 .block--discounts li:nth-child(1) .row { --d: 5; }
